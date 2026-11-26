@@ -1,0 +1,24 @@
+{
+  "register": {
+    "success": "Account created successfully! Please login to continue.",
+    "firstNameRequired": "First Name is required",
+    "passwordTooShort": "Password must be at least 6 characters",
+    "invalidEmail": "Enter a valid email address",
+    "userExists": "User already Exist"
+  },
+  "login": {
+    "success": "Logged in successfully",
+    "invalidCredentials": "Invalid credentials"
+  },
+  "logout": {
+    "success": "Logged out successfully"
+  },
+  "catalog": {
+    "noProducts": "No products found"
+  },
+  "cart": {
+    "maxQuantity": "Maximum quantity limit reached (9)",
+    "removed": "Removed from cart",
+    "itemRemoved": "Item removed from cart"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "jblSpeaker": {
+    "name": "JBL Charge 4 Bluetooth Speaker",
+    "price": 145,
+    "slug": "jbl-charge-4-bluetooth-speaker"
+  },
+  "search": {
+    "existing": "JBL",
+    "nonexistent": "bottle"
+  },
+  "priceFilter": {
+    "max": 100
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "validUser": {
+    "firstName": "Maria",
+    "lastName": "Silva",
+    "password": "Senha@123"
+  },
+  "passwords": {
+    "fiveChars": "12345",
+    "sixChars": "123456"
+  },
+  "invalidEmail": "ana@teste",
+  "onlySpaces": "   "
+}
