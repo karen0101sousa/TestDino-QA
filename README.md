@@ -164,4 +164,6 @@ A investigação de uma falha de automação, com o console do navegador, levou 
 
 Os resultados representam o comportamento observado durante a execução e não uma certificação de ausência de defeitos.
 
-Projeto desenvolvido para fins de estudo e construção de portfólio em Quality Assurance.
+---
+
+**Projeto desenvolvido para fins de estudo e construção de portfólio em Quality Assurance.**
